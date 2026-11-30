@@ -28,7 +28,7 @@ Talk to Claude naturally:
 
 2. **Install dependencies:**
 ```bash
-pip install mcp httpx
+pip install "mcp<2.0.0" httpx
 ```
 
 3. **Add to Claude Desktop** (`~/Library/Application Support/Claude/claude_desktop_config.json`):
